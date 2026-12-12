@@ -1,0 +1,22 @@
+,group,dtype,unique values,example,description
+customerID,id,str,7043,7590-VHVEG,Unique customer identifier (not a feature)
+gender,demographic,str,2,Female,Male / Female
+SeniorCitizen,demographic,int64,2,0,1 if the customer is 65 or older
+Partner,demographic,str,2,Yes,Has a partner
+Dependents,demographic,str,2,No,"Has dependents (children, etc.)"
+tenure,account,int64,73,1,Months with the company
+PhoneService,service,str,2,No,Has a phone line
+MultipleLines,service,str,3,No phone service,Has several phone lines (or no phone service)
+InternetService,service,str,3,DSL,"DSL, Fiber optic or No"
+OnlineSecurity,service,str,3,No,Online security add-on (or no internet service)
+OnlineBackup,service,str,3,Yes,Online backup add-on
+DeviceProtection,service,str,3,No,Device protection add-on
+TechSupport,service,str,3,No,Premium tech support add-on
+StreamingTV,service,str,3,No,Streaming TV add-on
+StreamingMovies,service,str,3,No,Streaming movies add-on
+Contract,account,str,3,Month-to-month,"Month-to-month, One year or Two year"
+PaperlessBilling,billing,str,2,Yes,Receives paperless bills
+PaymentMethod,billing,str,4,Electronic check,"Electronic check, Mailed check, Bank transfer (automatic), Credit card (automatic)"
+MonthlyCharges,billing,float64,1585,29.85,Current monthly bill (USD)
+TotalCharges,billing,str,6531,29.85,Total billed over the whole tenure (USD)
+Churn,target,str,2,No,TARGET: left within the last month

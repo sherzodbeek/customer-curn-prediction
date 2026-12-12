@@ -1,0 +1,7 @@
+risk,value,customers,churn_rate,mean_risk,expected_revenue_at_risk,recommended action
+Low risk,High value (bill ≥ median),267,0.09737827715355805,0.08952720844781754,27290.820012538392,No offer; protect experience (upsell carefully)
+Low risk,Low value (bill < median),513,0.07992202729044834,0.06838593779957318,17542.849242307944,No action
+Medium risk,High value (bill ≥ median),193,0.33678756476683935,0.38007961881937685,80168.61288403196,"Proactive service check, loyalty perk, fibre quality follow-up"
+Medium risk,Low value (bill < median),142,0.31690140845070425,0.3428920374527839,25846.080363297075,Automated email/SMS nudges; monitor monthly
+High risk,High value (bill ≥ median),220,0.6727272727272727,0.6810195907729334,154598.36018312172,"Priority: personal call, contract-upgrade offer with a price lock"
+High risk,Low value (bill < median),74,0.6621621621621622,0.6300646542300858,29650.296830488467,"Low-cost digital offer: autopay credit, free add-on trial"

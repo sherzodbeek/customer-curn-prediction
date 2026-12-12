@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Tools
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Dataset: downloaded by scripts/download_data.py, not redistributed in the repo
+data/raw/*
+!data/raw/.gitkeep
+
+# Per-customer scores contain rows of the dataset; regenerate them with the notebook
+results/test_customers_scored.csv

@@ -1,0 +1,3 @@
+,customers,churners,churn rate
+train,5634,1495,0.2653532126375577
+test,1409,374,0.2654364797728886
